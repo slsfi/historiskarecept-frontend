@@ -5,7 +5,7 @@ export const config: Config = {
     siteURLOrigin: "https://historiskarecept.sls.fi",
     projectNameDB: "historiskarecept",
     projectId: 11,
-    backendBaseURL: "https://api.sls.fi/digitaledition",
+    backendBaseURL: "https://historiskarecept-api.sls.fi/digitaledition",
     i18n: {
       languages: [
         { code: "sv", label: "Svenska", region: "FI" }
