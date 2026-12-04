@@ -8,10 +8,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## Unreleased
 
+
+
+## [4.2.3-production.1] – 2026-12-04
+
 ### Changed
 
-- Update to base version [`4.2.3`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.2.3) from upstream, original repository.
-- Change backend API to `https://historiskarecept-api.sls.fi/digitaledition`.
+- Update to base version [`4.2.3`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.2.3) from upstream, original repository. ([06505f6](https://github.com/slsfi/historiskarecept-frontend/commit/06505f638c3ddceae1327a42b4f02c13650e3416))
+- Change backend API to `https://historiskarecept-api.sls.fi/digitaledition`. ([b2ed005](https://github.com/slsfi/historiskarecept-frontend/commit/b2ed00592d606560cf3d67510f322225099f7730))
 
 
 
@@ -2242,6 +2246,7 @@ siteLogoDimensions: {
 [1.0.1]: https://github.com/slsfi/digital-edition-frontend-ng/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/v1.0.0
 
+[4.2.3-production.1]: https://github.com/slsfi/historiskarecept-frontend/compare/4.2.1-production.1...4.2.3-production.1
 [4.2.1-production.1]: https://github.com/slsfi/historiskarecept-frontend/compare/4.1.0-production.1...4.2.1-production.1
 [4.1.0-production.1]: https://github.com/slsfi/historiskarecept-frontend/compare/4.0.0-production.1...4.1.0-production.1
 [4.0.0-production.1]: https://github.com/slsfi/historiskarecept-frontend/compare/3.1.1-production.1...4.0.0-production.1
