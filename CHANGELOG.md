@@ -8,10 +8,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## Unreleased
 
+
+
+## [4.2.3-granska.1] – 2026-12-04
+
 ### Changed
 
-- Update to base version [`4.2.3`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.2.3) from upstream, original repository.
-- Change backend API to `https://granska-historiskarecept-api.sls.fi/digitaledition`.
+- Update to base version [`4.2.3`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.2.3) from upstream, original repository. ([2038c76](https://github.com/slsfi/historiskarecept-frontend/commit/2038c7650f65d31228683f2c302a871e828730a0))
+- Change backend API to `https://granska-historiskarecept-api.sls.fi/digitaledition`. ([3e7c83b](https://github.com/slsfi/historiskarecept-frontend/commit/3e7c83ba7ef082de7ded810324299ecbc107f022))
 
 
 
@@ -2305,6 +2309,7 @@ siteLogoDimensions: {
 [1.0.1]: https://github.com/slsfi/digital-edition-frontend-ng/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/v1.0.0
 
+[4.2.3-granska.1]: https://github.com/slsfi/historiskarecept-frontend/compare/4.2.1-granska.1...4.2.3-granska.1
 [4.2.1-granska.1]: https://github.com/slsfi/historiskarecept-frontend/compare/4.1.0-granska.1...4.2.1-granska.1
 [4.1.0-granska.1]: https://github.com/slsfi/historiskarecept-frontend/compare/4.0.0-granska.1...4.1.0-granska.1
 [4.0.0-granska.1]: https://github.com/slsfi/historiskarecept-frontend/compare/3.1.1-granska.1...4.0.0-granska.1
