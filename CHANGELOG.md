@@ -11,6 +11,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 ### Changed
 
 - Update to base version [`4.3.0`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.0) from upstream, original repository.
+- Nginx: set real IP from trusted upstream proxy.
 
 
 
