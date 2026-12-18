@@ -8,11 +8,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## Unreleased
 
+
+
+## [4.3.0-production.1] – 2026-12-18
+
 ### Changed
 
-- Update to base version [`4.3.0`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.0) from upstream, original repository.
-- Nginx: set real IP from trusted upstream proxy.
-- Disable static collection menu generation.
+- Update to base version [`4.3.0`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.0) from upstream, original repository. ([41960f6](https://github.com/slsfi/historiskarecept-frontend/commit/41960f6997f7892374df1c3e8dc7e75c7c768eb7))
+- Nginx: set real IP from trusted upstream proxy. ([d53e8d7](https://github.com/slsfi/historiskarecept-frontend/commit/d53e8d7958508c1eb28afc46c15ce7a5c7ce02bc))
+- Disable static collection menu generation. ([a7b3ec3](https://github.com/slsfi/historiskarecept-frontend/commit/a7b3ec373ec22c7c55944d54609c504f02c4c246))
 
 
 
@@ -2309,6 +2313,7 @@ siteLogoDimensions: {
 [1.0.1]: https://github.com/slsfi/digital-edition-frontend-ng/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/v1.0.0
 
+[4.3.0-production.1]: https://github.com/slsfi/historiskarecept-frontend/compare/4.2.3-production.1...4.3.0-production.1
 [4.2.3-production.1]: https://github.com/slsfi/historiskarecept-frontend/compare/4.2.1-production.1...4.2.3-production.1
 [4.2.1-production.1]: https://github.com/slsfi/historiskarecept-frontend/compare/4.1.0-production.1...4.2.1-production.1
 [4.1.0-production.1]: https://github.com/slsfi/historiskarecept-frontend/compare/4.0.0-production.1...4.1.0-production.1
