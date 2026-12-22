@@ -8,10 +8,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## Unreleased
 
+
+
+## [4.3.1-production.1] – 2026-12-22
+
 ### Changed
 
-- Update to base version [`4.3.1`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.1) from upstream, original repository.
-- Lower SSR rate limit limit to 60 requests per minute.
+- Update to base version [`4.3.1`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.1) from upstream, original repository. ([9a00094](https://github.com/slsfi/historiskarecept-frontend/commit/9a00094304584191693512b00112c5c22b437b85))
+- Lower SSR rate limit limit to 60 requests per minute. ([c1f8594](https://github.com/slsfi/historiskarecept-frontend/commit/c1f8594a1e9335a7f3c906af46d61a3587f87b0b))
 
 
 
@@ -2332,6 +2336,7 @@ siteLogoDimensions: {
 [1.0.1]: https://github.com/slsfi/digital-edition-frontend-ng/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/v1.0.0
 
+[4.3.1-production.1]: https://github.com/slsfi/historiskarecept-frontend/compare/4.3.1-production.1...4.3.1-production.1
 [4.3.0-production.1]: https://github.com/slsfi/historiskarecept-frontend/compare/4.2.3-production.1...4.3.0-production.1
 [4.2.3-production.1]: https://github.com/slsfi/historiskarecept-frontend/compare/4.2.1-production.1...4.2.3-production.1
 [4.2.1-production.1]: https://github.com/slsfi/historiskarecept-frontend/compare/4.1.0-production.1...4.2.1-production.1
